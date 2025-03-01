@@ -4,7 +4,7 @@ Steps:
 
 Enable GitHub Webhooks in repository settings.
 
-Set webhook URL: http://your-jenkins-server/github-webhook/.
+Set webhook URL: 
 
 Configure Jenkins to trigger builds when new code is pushed.
 
