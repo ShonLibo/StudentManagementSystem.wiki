@@ -1,0 +1,2 @@
+# Overview
+The Student Management System is a Java-based desktop application designed with a graphical user interface (GUI) using Java Swing. It includes functionalities for managing student records, handling database connections, and implementing automation tools like Jenkins for Continuous Integration/Continuous Deployment (CI/CD).
